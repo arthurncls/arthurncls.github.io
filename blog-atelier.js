@@ -30,7 +30,7 @@
  if (reducedMotion.matches || reducedData.matches || !("IntersectionObserver" in window)) return;
 
  const elements = [...document.querySelectorAll(
-   ".blog-feature, .story-method, .story-takeaways, .story-section"
+   ".blog-feature, .blog-article-card, .story-method, .story-takeaways, .story-section"
  )];
  if (!elements.length) return;
  const observer = new IntersectionObserver((entries, tracker) => {
