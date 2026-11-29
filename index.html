@@ -91,7 +91,7 @@
 <body>
   <div class="grain" aria-hidden="true"></div>
   <header class="site-header">
-    <a class="brand" href="#accueil"><span class="monogram">AN</span><span>Arthur Nicolas</span></a>
+    <a class="brand" href="#accueil"><span class="monogram author-avatar"><img src="assets/photos/arthur-avatar.webp" alt="" width="40" height="40"></span><span>Arthur Nicolas</span></a>
     <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
     <nav id="main-nav" class="nav" aria-label="Navigation principale">
       <a href="#auteur">Auteur</a>
@@ -158,13 +158,13 @@
 
       <div class="cinema-gallery-divider"><span>✦</span> À l’affiche <span>✦</span></div>
       <div class="cinema-posters" aria-label="Sélection de publications et projets">
-        <a class="cinema-poster poster-requiem" href="#requiem"  aria-label="Découvrir le roman : REQUIEM">
+        <a class="cinema-poster poster-requiem" href="livres/requiem.html"  aria-label="Découvrir le roman : REQUIEM">
           <img src="assets/books/requiem.webp" alt="Couverture du roman Requiem" loading="lazy">
           <span class="poster-grain" aria-hidden="true"></span>
           <span class="poster-number" aria-hidden="true">01 <span>／</span> 06</span>
           <span class="poster-content"><span class="poster-category">La Saga des Ombres · Tome I</span><strong class="poster-title">REQUIEM</strong><span class="poster-detail">La ville a ses démons.</span><span class="poster-cta">Découvrir le roman <span aria-hidden="true">↗</span></span></span>
         </a>
-        <a class="cinema-poster poster-interpolis" href="#livres"  aria-label="Découvrir le livre : INTERPOLIS">
+        <a class="cinema-poster poster-interpolis" href="livres/interpolis.html"  aria-label="Découvrir le livre : INTERPOLIS">
           <img src="assets/books/interpolis.webp" alt="Couverture du roman Interpolis" loading="lazy">
           <span class="poster-grain" aria-hidden="true"></span>
           <span class="poster-number" aria-hidden="true">02 <span>／</span> 06</span>
@@ -215,7 +215,7 @@
 
     <section class="section requiem" id="requiem">
       <figure class="cover-wrap">
-        <img src="assets/books/requiem.webp" alt="Couverture de Requiem, tome 1, d’Arthur Nicolas, illustrée par Emma Calleri">
+        <a class="feature-cover-link" href="livres/requiem.html" aria-label="Lire la fiche du livre Requiem"><img src="assets/books/requiem.webp" alt="Couverture de Requiem, tome 1, d’Arthur Nicolas, illustrée par Emma Calleri"></a>
         <figcaption>Illustration de couverture · Emma Calleri</figcaption>
       </figure>
       <div class="book-copy">
@@ -223,6 +223,7 @@
         <h2>Requiem</h2>
         <p class="meta">Dark fantasy urbaine gothique · Thriller fantastique adulte</p>
         <p class="logline">Dix ans après le meurtre de ses parents, Thomas Gray, justicier spectral né d'un pacte infernal, enquête avec la journaliste Stella Frost sur des crimes qui relient la pègre, la mairie et les fondations occultes de Ravenscrow.</p>
+        <a class="book-detail-link" href="livres/requiem.html">Entrer dans l’univers de Requiem <span aria-hidden="true">↗</span></a>
         <div class="facts">
           <span>Édition révisée · 16 juillet 2026</span>
           <span>374 pages</span>
@@ -258,30 +259,32 @@
     <section class="section books" id="livres">
       <div class="section-head books-head">
         <p class="eyebrow">Bibliographie</p>
-        <h2>Acheter les livres.</h2>
-        <p>Retrouvez les romans d'Arthur Nicolas sur Amazon. Les liens ci-dessous ouvrent directement la recherche correspondant à chaque édition.</p>
+        <h2>Explorer les romans.</h2>
+        <p>Deux œuvres, deux atmosphères. Cliquez sur une couverture pour explorer l’histoire, les personnages, la fiche technique et les liens pour commander chaque édition.</p>
       </div>
       <div class="bookstore-grid">
         <article class="store-card store-card-requiem">
-          <div class="store-cover">
+          <a class="store-cover store-cover-link" href="livres/requiem.html" aria-label="Découvrir le livre Requiem">
             <img src="assets/books/requiem.webp" alt="Couverture de Requiem d'Arthur Nicolas">
-          </div>
+          </a>
           <div class="store-copy">
             <p class="store-kicker">La Saga des Ombres · Tome I</p>
-            <h3>Requiem</h3>
+            <h3><a class="store-title-link" href="livres/requiem.html">Requiem</a></h3>
             <p>Dark fantasy urbaine gothique · édition révisée 2026 · 374 pages.</p>
-            <a class="button button-light" href="https://www.amazon.fr/s?k=Requiem+Arthur+Nicolas+B0H8Q5SGQV" target="_blank" rel="noreferrer sponsored">Voir Requiem sur Amazon</a>
+            <a class="store-detail-link" href="livres/requiem.html">Découvrir la fiche complète ↗</a>
+            <a class="button button-light" href="https://www.amazon.fr/s?k=Requiem+Arthur+Nicolas+B0H8Q5SGQV" target="_blank" rel="noreferrer sponsored">Rechercher sur Amazon ↗</a>
           </div>
         </article>
         <article class="store-card store-card-interpolis">
-          <div class="store-cover">
+          <a class="store-cover store-cover-link" href="livres/interpolis.html" aria-label="Découvrir le livre Interpolis">
             <img src="assets/books/interpolis.webp" alt="Couverture d’Interpolis d’Arthur Nicolas" loading="lazy">
-          </div>
+          </a>
           <div class="store-copy">
             <p class="store-kicker">Science-fiction · Thriller dystopique</p>
-            <h3>Interpolis</h3>
+            <h3><a class="store-title-link" href="livres/interpolis.html">Interpolis</a></h3>
             <p>Premier roman · Les Éditions du Net · 355 pages.</p>
-            <a class="button button-line" href="https://www.amazon.fr/s?k=Interpolis+Arthur+Nicolas+9782312152530" target="_blank" rel="noreferrer sponsored">Voir Interpolis sur Amazon</a>
+            <a class="store-detail-link" href="livres/interpolis.html">Découvrir la fiche complète ↗</a>
+            <a class="button button-line" href="https://www.amazon.fr/s?k=Interpolis+Arthur+Nicolas+9782312152530" target="_blank" rel="noreferrer sponsored">Rechercher sur Amazon ↗</a>
           </div>
         </article>
       </div>
