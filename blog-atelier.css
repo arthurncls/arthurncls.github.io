@@ -297,6 +297,10 @@ body.editorial-body{
  .editorial-body .story-quote{padding-left:20px}
  .editorial-body .story-end{padding:28px 23px}
 }
+/* Sur iPhone, conserver un accès principal clair plutôt que deux liens tassés. */
+@media(max-width:620px){
+ .editorial-body .blog-header-links .back-link{display:none}
+}
 @media(max-width:405px){
  .editorial-body .subpage-header .brand>span:last-child{font-size:.82rem}
  .editorial-body .blog-header-links .back-link{display:none}
