@@ -40,3 +40,175 @@
 .topic-podcast .podcast-title h2{font-size:clamp(3.2rem,10vw,5rem)}
 .topic-page footer{flex-wrap:wrap;gap:13px}
 }
+
+
+/* Identité "Dans l'Ombre des Livres" — ivoire, bleu encre, laiton vieilli.
+   Les teintes reprennent la couverture du podcast, pas le thème Requiem. */
+body.topic-podcast{
+  --ink:#152b3a;--ivory-paper:#ebe2d3;--podcast-brass:#aa8e53;
+  color:var(--ink);
+  background:radial-gradient(ellipse 70% 38% at 12% 18%,rgba(215,194,157,.45),transparent 73%),
+             linear-gradient(145deg,#f1e9df 0%,#d7d0c5 48%,#eee4d8 100%);
+}
+.topic-podcast .subpage-header{
+ background:#142a3a;border-bottom:1px solid #9a805c;
+ box-shadow:0 9px 25px rgba(21,36,47,.13);
+}
+.topic-podcast .brand,.topic-podcast .back-link{color:#f7efdf}
+.topic-podcast .topic-hero{
+ background:radial-gradient(ellipse 46% 90% at 83% 21%,rgba(193,160,102,.27),transparent 77%),
+            linear-gradient(122deg,#f0e8db,#d7cbbb 72%,#efeadf);
+ border-bottom:1px solid rgba(151,125,83,.4);
+}
+.topic-podcast .topic-hero::before{
+ opacity:.18;background:repeating-linear-gradient(90deg,transparent 0 122px,rgba(76,65,55,.12) 123px,transparent 124px);
+}
+.topic-podcast .topic-breadcrumb,.topic-podcast .topic-breadcrumb a{color:#53616c}
+.topic-podcast .topic-eyebrow{color:#8e703d}
+.topic-podcast .topic-hero h1{color:#122f43;text-shadow:0 6px 30px rgba(174,152,115,.15)}
+.topic-podcast .topic-hero>p:last-child{color:#3b4c57}
+.topic-podcast .podcast{
+ background:radial-gradient(circle at 7% 75%,rgba(170,137,80,.2),transparent 46%),
+            linear-gradient(145deg,#f0e7d8 0%,#dfd8ca 70%,#eae1d2 100%);
+ color:#1a3444;
+}
+.topic-podcast .podcast-title .eyebrow{color:#997a40}
+.topic-podcast .podcast-title h2{
+ color:#122e41;font-family:"Cormorant Garamond",Georgia,serif;
+ text-shadow:0 4px 22px rgba(122,102,76,.1);
+}
+.topic-podcast .podcast-artwork{
+ padding:10px;border:1px solid rgba(144,117,70,.55);
+ background:#eee3d1;box-shadow:0 22px 55px rgba(40,37,29,.22);
+}
+.topic-podcast .podcast-artwork img{
+ border:0;box-shadow:none;filter:none;
+}
+.topic-podcast .podcast .copy{color:#354958}
+.topic-podcast .podcast .copy .intro{color:#16354a}
+.topic-podcast .podcast .copy>p:not(.intro){color:#445764}
+.topic-podcast .podcast-player{
+ background:#122838;border-color:#9e845c;
+ box-shadow:0 20px 48px rgba(15,38,54,.23);
+}
+.topic-podcast .rss-head{
+ border-bottom:1px solid rgba(142,121,88,.35);padding-bottom:13px;
+}
+.topic-podcast .rss-head .eyebrow{color:#806637}
+.topic-podcast .rss-head a{color:#25576b;border-color:rgba(37,87,107,.45)}
+.topic-podcast .rss-episodes{
+ background:#c5b6a0;border-color:#c5b6a0;gap:1px;
+}
+.topic-podcast .rss-episode{
+ background:linear-gradient(125deg,#fff9f0,#e9e2d6);
+ color:#173448;
+}
+.topic-podcast .rss-episode h3{color:#142e40}
+.topic-podcast .rss-episode p,.topic-podcast .rss-loading{color:#53606a}
+.topic-podcast .rss-episode time{color:#927441}
+.topic-podcast .rss-episode .episode-link{color:#235f79;border-color:rgba(35,95,121,.42)}
+.topic-podcast .podcast .actions a{border-radius:999px;font-weight:600}
+.topic-podcast .podcast .actions .button-light{
+ background:#17384c;color:#f4e8d2;border-color:#17384c;
+}
+.topic-podcast .podcast .actions .button-light:hover{
+ background:#285875;border-color:#285875;color:#fff;
+}
+.topic-podcast .podcast .actions .button-line{
+ background:rgba(255,251,244,.65);color:#1b4054;border-color:#a79372;
+}
+.topic-podcast .podcast .actions .button-line:hover{background:#fff;border-color:#65573e}
+.topic-podcast footer{
+ border-top:1px solid #ad9c81;background:#152f40;color:#ebe3d6;
+}
+.topic-podcast footer a{color:#f1e8d7}
+
+/* Rencontres : lumière de librairie, cuivre, brun noisette et or chaud. */
+body.topic-rencontres{
+ --meet-amber:#eabf80;
+ background:radial-gradient(circle at 85% 10%,rgba(164,105,59,.29),transparent 55%),
+            linear-gradient(145deg,#180f0e,#392016 50%,#1a1011);
+}
+.topic-rencontres .subpage-header{
+ background:rgba(36,19,17,.96);border-bottom:1px solid rgba(239,193,132,.27);
+}
+.topic-rencontres .topic-hero{
+ background:radial-gradient(ellipse 37% 68% at 86% 16%,rgba(221,163,90,.26),transparent 68%),
+            linear-gradient(122deg,#24120f 8%,#5e3220 75%,#30150f);
+ border-bottom:1px solid rgba(243,193,130,.32);
+}
+.topic-rencontres .topic-hero::after{
+ content:"";pointer-events:none;position:absolute;right:-115px;top:-185px;
+ width:540px;height:540px;z-index:-1;border-radius:50%;
+ border:1px solid rgba(239,201,145,.16);
+ box-shadow:0 0 0 65px rgba(239,201,145,.034),0 0 0 124px rgba(239,201,145,.018);
+}
+.topic-rencontres .topic-breadcrumb,.topic-rencontres .topic-breadcrumb a{color:#e5cdb8}
+.topic-rencontres .topic-eyebrow{color:#eac08b}
+.topic-rencontres .topic-hero h1{color:#fff0dd}
+.topic-rencontres .topic-hero>p:last-child{color:#e7cbb0}
+.topic-rencontres .encounters{
+ background:radial-gradient(circle at 8% 15%,rgba(184,109,60,.14),transparent 45%),
+            linear-gradient(132deg,#1b1010,#352016 55%,#1c1313);
+}
+.topic-rencontres .encounter-head .eyebrow,
+.topic-rencontres .events-label .eyebrow,
+.topic-rencontres .archive-head .eyebrow{color:#dfb97f}
+.topic-rencontres .encounter-head h2,.topic-rencontres .archive-head h3{
+ color:#fff1df;
+}
+.topic-rencontres .encounter-head>p:last-child{color:#ddc5b2}
+.topic-rencontres .encounter-photo{
+ max-width:1030px;border-radius:4px;
+ background:linear-gradient(90deg,rgba(219,175,121,.08),transparent 70%);
+ padding:12px;border:1px solid rgba(230,178,114,.27);
+ box-shadow:0 22px 55px rgba(17,9,7,.26);
+}
+.topic-rencontres .encounter-photo img{
+ border:0;filter:sepia(.27) saturate(.88) contrast(1.06);
+}
+.topic-rencontres .encounter-photo figcaption{color:#e3c4a9}
+.topic-rencontres .events-label>span{color:#cdb09b}
+.topic-rencontres .upcoming-card.upcoming-event{
+ background:linear-gradient(120deg,rgba(75,39,24,.96),rgba(29,20,19,.98));
+ border:1px solid rgba(240,188,119,.46);
+ border-left:4px solid #e2b474;
+ box-shadow:0 25px 65px rgba(20,9,7,.3);
+}
+.topic-rencontres .upcoming-date{border-right-color:rgba(243,189,112,.35)}
+.topic-rencontres .upcoming-date .timeline-kicker{color:#eecf9e}
+.topic-rencontres .upcoming-date time{color:#ffe5b9}
+.topic-rencontres .upcoming-date time span{color:#dcc3a7}
+.topic-rencontres .upcoming-details h3{color:#fff3e3}
+.topic-rencontres .upcoming-details p{color:#e1c5af}
+.topic-rencontres .upcoming-details .upcoming-venue{color:#fae0c4}
+.topic-rencontres .upcoming-details .upcoming-hours{color:#edc588}
+.topic-rencontres .upcoming-event>a{
+ color:#28180f!important;background:#e7bb7b;
+ display:inline-flex;padding:11px 16px;border-radius:100px;
+ font-size:.76rem;font-weight:700;text-decoration:none;
+}
+.topic-rencontres .upcoming-event>a:hover{background:#fff0ce}
+.topic-rencontres .timeline-archive{
+ background:rgba(231,173,112,.26);border-color:rgba(231,173,112,.26);
+}
+.topic-rencontres .timeline-archive article{
+ position:relative;background:linear-gradient(135deg,#362117,#211715);
+ border:1px solid rgba(223,171,117,.17);
+ box-shadow:inset 0 1px rgba(255,233,204,.06);
+}
+.topic-rencontres .timeline-archive article::before{
+ content:"";position:absolute;left:30px;top:28px;width:20px;height:2px;background:#cf9b66;
+}
+.topic-rencontres .timeline-archive article time{color:#e0b57c;padding-top:20px}
+.topic-rencontres .timeline-archive article h3{color:#fff0dc}
+.topic-rencontres .timeline-archive article p{color:#cbb19d}
+.topic-rencontres footer{background:#22130f;border-top:1px solid rgba(245,192,125,.2)}
+@media(max-width:760px){
+ .topic-podcast .podcast{background:linear-gradient(155deg,#f0e7d8,#e0d7c8)}
+ .topic-podcast .podcast-artwork{padding:7px;max-width:370px}
+ .topic-rencontres .topic-hero::after{width:300px;height:300px;right:-120px;top:-90px}
+ .topic-rencontres .encounter-photo{padding:7px}
+ .topic-rencontres .upcoming-date{border-right:0}
+ .topic-rencontres .upcoming-event>a{justify-self:start}
+}
