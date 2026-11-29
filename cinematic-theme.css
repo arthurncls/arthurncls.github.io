@@ -250,3 +250,46 @@ body{
   .silver-highlight-ring,.cinema-poster,.cinema-poster img{transition:none}
   .silver-highlight:hover .silver-highlight-ring,.cinema-poster:hover,.cinema-poster:hover img{transform:none}
 }
+
+
+/* Portrait officiel à la place du monogramme AN */
+.brand .author-avatar{
+  width:40px;height:40px;padding:2px;display:grid;place-items:center;flex:none;
+  border-radius:50%;overflow:hidden;
+  border:1px solid rgba(231,224,232,.65);
+  background:linear-gradient(135deg,#77717d,#1a1017);
+  box-shadow:0 0 0 2px rgba(12,8,13,.85),0 0 0 3px rgba(197,188,200,.26);
+}
+.brand .author-avatar img{
+  display:block;width:100%;height:100%;aspect-ratio:1;object-fit:cover;object-position:center;
+  border-radius:50%;filter:grayscale(1) contrast(1.12);
+}
+.brand:hover .author-avatar{border-color:#f1e8f2;box-shadow:0 0 0 2px rgba(12,8,13,.9),0 0 0 4px rgba(202,185,203,.38)}
+.story-author-photo{border-radius:50%;padding:2px;overflow:hidden}
+.story-author-photo img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;filter:grayscale(1) contrast(1.1)}
+/* Parcours fluide vers les pages des livres */
+.store-cover-link{display:block;line-height:0;text-decoration:none;position:relative;overflow:hidden}
+.store-cover-link img,.feature-cover-link img{transition:transform .32s,filter .32s}
+.store-cover-link:hover img,.store-cover-link:focus-visible img,.feature-cover-link:hover img,.feature-cover-link:focus-visible img{transform:scale(1.045);filter:brightness(1.13)}
+.store-title-link{text-decoration:none;color:inherit}
+.store-title-link:hover{color:#e4c7d4}
+.store-detail-link,.book-detail-link{display:inline-flex;align-items:center;gap:15px;color:#dfb9c8;text-decoration:none;border-bottom:1px solid rgba(219,161,190,.4);font-size:.78rem;font-weight:600;letter-spacing:.02em;padding-bottom:5px}
+.store-detail-link{margin:0 0 21px}
+.book-detail-link{margin:9px 0 24px;font-size:.88rem}
+.store-detail-link:hover,.book-detail-link:hover{border-color:#e5c5d4;color:#fff}
+.feature-cover-link{display:block;line-height:0}
+.feature-cover-link img{width:100%;height:auto}
+.store-card-requiem{background:linear-gradient(135deg,rgba(37,11,22,.98),rgba(12,8,13,.98));border-top:2px solid #9d3756}
+.store-card-interpolis{background:linear-gradient(135deg,rgba(8,32,44,.97),rgba(9,14,24,.98));border-top:2px solid #247d95}
+.store-card-interpolis .store-title-link:hover,.store-card-interpolis .store-detail-link:hover{color:#bdeef4}
+.store-card-interpolis .store-detail-link{color:#82c9d9;border-color:rgba(87,181,204,.4)}
+.store-card-interpolis .store-detail-link:hover{border-color:#bdeef4}
+.store-cover-link:focus-visible,.feature-cover-link:focus-visible{outline:2px solid #e6dae5;outline-offset:5px}
+@media(max-width:640px){
+ .brand .author-avatar{width:36px;height:36px}
+ .book-detail-link{margin-bottom:27px}
+}
+@media(prefers-reduced-motion:reduce){
+ .store-cover-link img,.feature-cover-link img{transition:none}
+ .store-cover-link:hover img,.feature-cover-link:hover img{transform:none}
+}
