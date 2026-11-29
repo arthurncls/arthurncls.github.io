@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#08090c">
+  <meta name="theme-color" content="#19080f">
   <meta name="description" content="Site officiel d'Arthur Nicolas, auteur de dark fantasy urbaine et de thriller gothique. Découvrez Requiem, La Saga des Ombres, ses rencontres et le podcast Dans l'Ombre des Livres.">
   <meta name="author" content="Arthur Nicolas">
   <meta name="robots" content="index,follow">
@@ -25,6 +25,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="cinematic-theme.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -114,10 +115,87 @@
         <p class="lead">Des villes malades, des personnages imparfaits et des histoires où le fantastique ne cache jamais la violence du réel : il la révèle.</p>
         <div class="actions">
           <a class="button button-light" href="#requiem">Découvrir Requiem</a>
-          <a class="button button-line" href="#rencontres">Rencontres & médias</a>
+          <a class="button button-line" href="#affiche">Explorer l’univers</a>
         </div>
       </div>
       <a class="scroll" href="#auteur">Entrer dans l'univers ↓</a>
+    </section>
+
+
+    <section class="cinema-gallery" id="affiche" aria-labelledby="cinema-heading">
+      <div class="cinema-gallery-header">
+        <span class="cinema-eyebrow">Arthur Nicolas · La collection</span>
+        <h2 id="cinema-heading">Un univers à <em>explorer.</em></h2>
+        <p>Romans, podcast, enquêtes et rencontres : entrez dans les différentes pièces de mon univers.</p>
+      </div>
+
+      <nav class="silver-highlights" aria-label="Rubriques à la une">
+        <a class="silver-highlight" href="#auteur" aria-label="Accéder à la rubrique Auteur">
+          <span class="silver-highlight-ring"><span class="silver-highlight-core"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 3.7c-3.5-.9-8.5 1.4-11.6 4.5-2.1 2.1-2.9 4.5-2.5 6.7l3.1 3.1c2.2.4 4.6-.4 6.7-2.5 3.1-3.1 5.4-8.1 4.5-11.6Z"/><path d="m4 20 11-11M4 20l3.5-8"/><path d="m12 6 6 6"/></svg></span></span>
+          <span class="silver-highlight-label">Auteur</span>
+        </a>
+        <a class="silver-highlight" href="#requiem" aria-label="Accéder à la rubrique Romans">
+          <span class="silver-highlight-ring"><span class="silver-highlight-core"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7c-2.4-1.9-5.8-2.5-9-2v13c3.2-.5 6.6.1 9 2 2.4-1.9 5.8-2.5 9-2V5c-3.2-.5-6.6.1-9 2Z"/><path d="M12 7v13M6 9h3M15 9h3"/></svg></span></span>
+          <span class="silver-highlight-label">Romans</span>
+        </a>
+        <a class="silver-highlight" href="#podcast" aria-label="Accéder à la rubrique Podcast">
+          <span class="silver-highlight-ring"><span class="silver-highlight-core"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="12" rx="3"/><path d="M5.5 10.5a6.5 6.5 0 0 0 13 0M12 17v4M8 21h8"/></svg></span></span>
+          <span class="silver-highlight-label">Podcast</span>
+        </a>
+        <a class="silver-highlight" href="#blog" aria-label="Accéder à la rubrique Enquêtes">
+          <span class="silver-highlight-ring"><span class="silver-highlight-core"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM7 4V2h10v2M8 8h8M8 12h8M8 16h5"/></svg></span></span>
+          <span class="silver-highlight-label">Enquêtes</span>
+        </a>
+        <a class="silver-highlight" href="#rencontres" aria-label="Accéder à la rubrique Rencontres">
+          <span class="silver-highlight-ring"><span class="silver-highlight-core"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="1.5"/><path d="M7 2v6M17 2v6M3 10h18M8 14h2M14 14h2M8 18h2"/></svg></span></span>
+          <span class="silver-highlight-label">Rencontres</span>
+        </a>
+        <a class="silver-highlight" href="#presse" aria-label="Accéder à la rubrique Presse">
+          <span class="silver-highlight-ring"><span class="silver-highlight-core"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v15H4zM7 2v2M17 2v2M8 8h8M8 12h8M8 16h5"/><path d="m17 15 2 2 2-2"/></svg></span></span>
+          <span class="silver-highlight-label">Presse</span>
+        </a>
+      </nav>
+
+      <div class="cinema-gallery-divider"><span>✦</span> À l’affiche <span>✦</span></div>
+      <div class="cinema-posters" aria-label="Sélection de publications et projets">
+        <a class="cinema-poster poster-requiem" href="#requiem"  aria-label="Découvrir le roman : REQUIEM">
+          <img src="assets/books/requiem.webp" alt="Couverture du roman Requiem" loading="lazy">
+          <span class="poster-grain" aria-hidden="true"></span>
+          <span class="poster-number" aria-hidden="true">01 <span>／</span> 06</span>
+          <span class="poster-content"><span class="poster-category">La Saga des Ombres · Tome I</span><strong class="poster-title">REQUIEM</strong><span class="poster-detail">La ville a ses démons.</span><span class="poster-cta">Découvrir le roman <span aria-hidden="true">↗</span></span></span>
+        </a>
+        <a class="cinema-poster poster-interpolis" href="#livres"  aria-label="Découvrir le livre : INTERPOLIS">
+          <img src="assets/books/interpolis.webp" alt="Couverture du roman Interpolis" loading="lazy">
+          <span class="poster-grain" aria-hidden="true"></span>
+          <span class="poster-number" aria-hidden="true">02 <span>／</span> 06</span>
+          <span class="poster-content"><span class="poster-category">Roman · Dystopie</span><strong class="poster-title">INTERPOLIS</strong><span class="poster-detail">Une autre face de la cité.</span><span class="poster-cta">Découvrir le livre <span aria-hidden="true">↗</span></span></span>
+        </a>
+        <a class="cinema-poster poster-podcast" href="#podcast"  aria-label="Écouter : DANS L’OMBRE DES LIVRES">
+          <img src="assets/photos/podcast-dans-ombre-livres.webp" alt="Visuel du podcast Dans l’Ombre des Livres" loading="lazy">
+          <span class="poster-grain" aria-hidden="true"></span>
+          <span class="poster-number" aria-hidden="true">03 <span>／</span> 06</span>
+          <span class="poster-content"><span class="poster-category">Podcast · Coulisses du livre</span><strong class="poster-title">DANS L’OMBRE<br>DES LIVRES</strong><span class="poster-detail">Le livre, côté ombre.</span><span class="poster-cta">Écouter <span aria-hidden="true">↗</span></span></span>
+        </a>
+        <a class="cinema-poster poster-enquete" href="blog/edition-independante-crise-derives-2026.html"  aria-label="Lire l’enquête : L’ENVERS DU DÉCOR">
+          <span class="poster-ornament" aria-hidden="true">✣</span>
+          <span class="poster-grain" aria-hidden="true"></span>
+          <span class="poster-number" aria-hidden="true">04 <span>／</span> 06</span>
+          <span class="poster-content"><span class="poster-category">Enquête · 2026</span><strong class="poster-title">L’ENVERS<br>DU DÉCOR</strong><span class="poster-detail">Quand la crise révèle les dérives de l’édition.</span><span class="poster-cta">Lire l’enquête <span aria-hidden="true">↗</span></span></span>
+        </a>
+        <a class="cinema-poster poster-pusignan" href="#rencontres"  aria-label="Voir la rencontre : PUSIGNAN 2027">
+          <img src="assets/photos/arthur-signing-ravenscrow.webp" alt="Arthur Nicolas en séance de dédicace" loading="lazy">
+          <span class="poster-grain" aria-hidden="true"></span>
+          <span class="poster-number" aria-hidden="true">05 <span>／</span> 06</span>
+          <span class="poster-content"><span class="poster-category">Rencontre · Septembre 2027</span><strong class="poster-title">PUSIGNAN<br>2027</strong><span class="poster-detail">Deux jours autour des livres.</span><span class="poster-cta">Voir la rencontre <span aria-hidden="true">↗</span></span></span>
+        </a>
+        <a class="cinema-poster poster-bfm" href="https://www.dailymotion.com/video/x9rkasw" target="_blank" rel="noopener noreferrer" aria-label="Voir l’interview : DERRIÈRE LES PAGES">
+          <img src="assets/photos/arthur-author-ravenscrow.webp" alt="Arthur Nicolas avec son roman Ravenscrow" loading="lazy">
+          <span class="poster-grain" aria-hidden="true"></span>
+          <span class="poster-number" aria-hidden="true">06 <span>／</span> 06</span>
+          <span class="poster-content"><span class="poster-category">Interview · BFM DICI</span><strong class="poster-title">DERRIÈRE<br>LES PAGES</strong><span class="poster-detail">Le parcours d’un auteur.</span><span class="poster-cta">Voir l’interview <span aria-hidden="true">↗</span></span></span>
+        </a>
+      </div>
+      <p class="cinema-gallery-note">Collection éditoriale · Des univers à découvrir, pas un flux Instagram automatique</p>
     </section>
 
     <section class="section author" id="auteur">
