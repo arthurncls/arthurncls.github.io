@@ -1,0 +1,42 @@
+/* Pages éditoriales dédiées : une page, un sujet. */
+.topic-page{background:radial-gradient(ellipse 60% 30% at 80% 0%,rgba(106,34,64,.28),transparent),linear-gradient(145deg,#09090d,#210c17 51%,#09090d);color:#e7e0d8}
+.topic-page .subpage-header{position:sticky;top:0;z-index:30;background:rgba(12,7,13,.94)}
+.topic-page .back-link{color:#e0ccd9}
+.topic-hero{position:relative;isolation:isolate;padding:clamp(55px,7vw,110px) clamp(24px,7vw,112px) clamp(60px,7vw,105px);overflow:hidden;border-bottom:1px solid rgba(222,195,213,.22);background:radial-gradient(circle at 88% 20%,rgba(124,29,63,.28),transparent 36%),linear-gradient(115deg,#0b090f,#250d1b)}
+.topic-hero::before{content:"";position:absolute;pointer-events:none;inset:0;z-index:-1;opacity:.18;background:repeating-linear-gradient(90deg,transparent 0 130px,rgba(243,211,226,.11) 131px,transparent 132px)}
+.topic-breadcrumb{margin:0 0 clamp(40px,5vw,75px);font-size:.68rem;letter-spacing:.05em;color:#a398a5}
+.topic-breadcrumb a{color:#cfc5ce;text-decoration:none}
+.topic-eyebrow{font-size:.67rem;letter-spacing:.23em;color:#d9b2c5;text-transform:uppercase;font-weight:600;margin:0 0 18px}
+.topic-hero h1{font-family:var(--serif);font-size:clamp(4rem,9vw,9.5rem);font-weight:600;line-height:.91;letter-spacing:-.055em;max-width:1080px;margin:0 0 23px}
+.topic-hero>p:last-child{font-family:var(--serif);font-size:clamp(1.45rem,2.2vw,2.35rem);line-height:1.2;max-width:670px;margin:0;color:#c7b4c2}
+.topic-page .section{border-bottom:0;scroll-margin-top:70px}
+.topic-auteur .author-portrait-section{padding-top:95px}
+.topic-auteur .author-profile-panel h2{font-size:clamp(4.4rem,7vw,8rem)}
+.topic-rencontres .encounters{background:radial-gradient(circle at 90% 20%,rgba(123,32,70,.2),transparent 38%),linear-gradient(148deg,#0c080e,#1d0c18 65%,#0c080e)}
+.topic-rencontres .encounter-head>p:last-child{color:#c0b4bd;max-width:730px}
+.topic-rencontres .upcoming-event{background:linear-gradient(110deg,rgba(35,16,28,.9),rgba(13,12,19,.94));border:1px solid rgba(218,172,198,.33);box-shadow:0 22px 70px rgba(0,0,0,.18)}
+.topic-rencontres .timeline-archive article{background:linear-gradient(120deg,rgba(37,17,29,.8),rgba(11,10,17,.76));border-color:rgba(218,186,206,.25)}
+.topic-rencontres .timeline-archive article h3{color:#efe2e9}
+.topic-podcast .podcast{background:radial-gradient(circle at 10% 80%,rgba(90,22,49,.24),transparent 50%),linear-gradient(125deg,#0e0a13,#210d1c 65%,#0b090f)}
+.topic-podcast .podcast .copy{max-width:830px}
+.topic-podcast .podcast-player{border:1px solid rgba(219,192,209,.2);padding:7px;background:#100a11;box-shadow:0 21px 56px rgba(0,0,0,.25)}
+.topic-podcast .rss-episodes{margin-top:20px}
+.topic-podcast .rss-episode{background:linear-gradient(120deg,rgba(35,15,28,.8),rgba(11,11,17,.91))}
+.topic-contact .contact{min-height:53vh;background:radial-gradient(circle at 70% 28%,rgba(114,32,68,.25),transparent 52%),#110b12}
+.topic-contact .contact-links{gap:15px}
+.topic-contact .contact-links a{border:1px solid rgba(223,193,211,.31);padding:15px 19px;background:rgba(47,19,38,.35);text-decoration:none}
+.topic-contact .contact-links a:hover{border-color:#edc5dc;background:rgba(100,30,65,.3)}
+.topic-page footer{border-top:1px solid rgba(223,194,210,.14);background:#0b090e}
+.topic-page footer a{text-decoration:none;color:#d9c6d2}
+@media(max-width:980px){.topic-auteur .author-profile-panel h2{font-size:clamp(5rem,11vw,7.5rem)}}
+@media(max-width:640px){
+.topic-hero{padding:49px 22px 55px}
+.topic-hero h1{font-size:clamp(3.6rem,12vw,6rem)}
+.topic-hero>p:last-child{font-size:1.45rem}
+.topic-page .section{padding:75px 22px}
+.topic-auteur .author-portrait-section{padding-top:72px}
+.topic-rencontres .upcoming-event{padding:24px 20px}
+.topic-podcast .podcast{gap:35px}
+.topic-podcast .podcast-title h2{font-size:clamp(3.2rem,10vw,5rem)}
+.topic-page footer{flex-wrap:wrap;gap:13px}
+}
