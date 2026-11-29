@@ -85,3 +85,22 @@ if(rssContainer){
       rssContainer.innerHTML='<p class="rss-loading">Les épisodes restent disponibles dans le lecteur Spotify ci-dessus.</p>';
     });
 }
+
+// Compatibilité des anciens liens partagés avant le nouveau site à pages dédiées.
+if(document.querySelector(".cinema-gallery") && window.location.hash){
+  const legacyRoutes={
+    auteur:"auteur.html",
+    requiem:"livres/requiem.html",
+    livres:"index.html#affiche",
+    univers:"livres/requiem.html",
+    rencontres:"rencontres.html",
+    podcast:"podcast.html",
+    blog:"blog.html",
+    presse:"presse.html",
+    contact:"contact.html"
+  };
+  const oldHash=decodeURIComponent(window.location.hash.slice(1));
+  if(Object.prototype.hasOwnProperty.call(legacyRoutes,oldHash)){
+    window.location.replace(legacyRoutes[oldHash]);
+  }
+}
