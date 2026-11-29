@@ -542,3 +542,48 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #e6
  .book-body .amazon-cart svg{width:18px;height:18px}
 }
 @media(prefers-reduced-motion:reduce){.book-body .book-buy.amazon-pill{transition:none}}
+
+
+/* Vidéo d’archive intégrée à l’espace presse uniquement. */
+.press-page .press-video-block{
+ max-width:980px;margin:32px 0 42px;
+ border:1px solid rgba(214,191,206,.34);
+ background:linear-gradient(135deg,rgba(34,19,31,.95),rgba(10,10,16,.95));
+ box-shadow:0 22px 55px rgba(0,0,0,.26);
+ overflow:hidden;
+}
+.press-page .press-video-header{padding:27px 29px 21px}
+.press-page .press-video-header>span{
+ display:block;font-size:.67rem;text-transform:uppercase;
+ letter-spacing:.2em;color:#d9aeba;font-weight:600;margin-bottom:11px
+}
+.press-page .press-video-header h3{
+ font-family:var(--serif);font-size:clamp(2rem,3.5vw,3rem);
+ font-weight:600;margin:0 0 12px;color:#f2e8ed;line-height:1.06;
+}
+.press-page .press-video-header p{
+ font-size:.86rem;color:#c8b7c2;line-height:1.6;margin:0;
+}
+.press-page .press-video-frame{
+ position:relative;width:100%;aspect-ratio:16/9;
+ background:radial-gradient(circle at 50% 50%,#2c1527,#050608);
+}
+.press-page .press-video-frame iframe{
+ position:absolute;inset:0;display:block;width:100%;height:100%;
+ border:0;background:#09090d;
+}
+.press-page .press-video-footer{
+ display:flex;align-items:center;justify-content:space-between;
+ flex-wrap:wrap;gap:11px 18px;padding:17px 28px 20px;
+ border-top:1px solid rgba(213,186,199,.2);
+}
+.press-page .press-video-footer span{font-size:.7rem;line-height:1.5;color:#a9a1aa}
+.press-page .press-video-footer a{
+ font-size:.79rem;color:#e5bdcb;text-decoration:none;
+ border-bottom:1px solid rgba(224,169,189,.55);padding-bottom:4px;
+}
+.press-page .press-video-footer a:hover{color:#fff;border-color:#fff}
+@media(max-width:620px){
+ .press-page .press-video-header{padding:23px 20px 17px}
+ .press-page .press-video-footer{padding:17px 19px}
+}
