@@ -28,64 +28,92 @@
   <link rel="stylesheet" href="cinematic-theme.css">
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://arthurnicolas.fr/#arthur-nicolas",
-        "name": "Arthur Nicolas",
-        "url": "https://arthurnicolas.fr/",
-        "jobTitle": "Auteur",
-        "sameAs": [
-          "https://instagram.com/artncls_auteur",
-          "https://linktr.ee/artncls_auteur"
-        ]
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://arthurnicolas.fr/#arthur-nicolas",
+      "name": "Arthur Nicolas",
+      "url": "https://arthurnicolas.fr/",
+      "jobTitle": "Auteur",
+      "sameAs": [
+        "https://instagram.com/artncls_auteur",
+        "https://linktr.ee/artncls_auteur"
+      ]
+    },
+    {
+      "@type": "Book",
+      "name": "Requiem",
+      "alternateName": "La Saga des Ombres — Tome I",
+      "isbn": "9798198698017",
+      "datePublished": "2026-07-16",
+      "inLanguage": "fr",
+      "numberOfPages": 374,
+      "genre": [
+        "Dark fantasy urbaine gothique",
+        "Thriller fantastique",
+        "Horreur gothique"
+      ],
+      "author": {
+        "@id": "https://arthurnicolas.fr/#arthur-nicolas"
       },
-      {
-        "@type": "Book",
-        "name": "Requiem",
-        "alternateName": "La Saga des Ombres — Tome I",
-        "isbn": "9798198698017",
-        "datePublished": "2026-07-16",
-        "inLanguage": "fr",
-        "numberOfPages": 374,
-        "genre": ["Dark fantasy urbaine gothique", "Thriller fantastique", "Horreur gothique"],
-        "author": {"@id": "https://arthurnicolas.fr/#arthur-nicolas"},
-        "image": "https://arthurnicolas.fr/assets/books/requiem.webp"
+      "image": "https://arthurnicolas.fr/assets/books/requiem.webp",
+      "url": "https://arthurnicolas.fr/livres/requiem.html"
+    },
+    {
+      "@type": "Book",
+      "name": "Interpolis",
+      "url": "https://arthurnicolas.fr/livres/interpolis.html",
+      "isbn": "9782312152530",
+      "numberOfPages": 355,
+      "datePublished": "2025-04-30",
+      "inLanguage": "fr",
+      "genre": [
+        "Science-fiction",
+        "Thriller dystopique"
+      ],
+      "author": {
+        "@id": "https://arthurnicolas.fr/#arthur-nicolas"
       },
-      {
-        "@type": "Event",
-        "name": "Salon du livre de Pusignan 2027",
-        "startDate": "2027-09-18T10:00:00+02:00",
-        "endDate": "2027-09-19T17:00:00+02:00",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "location": {
-          "@type": "Place",
-          "name": "Centre culturel de l'Odyssée",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "3 allée de l'Odyssée",
-            "postalCode": "69330",
-            "addressLocality": "Pusignan",
-            "addressCountry": "FR"
-          }
-        },
-        "performer": {"@id": "https://arthurnicolas.fr/#arthur-nicolas"},
-        "url": "https://salon-livre-pusignan.com/edition-2027/"
+      "image": "https://arthurnicolas.fr/assets/books/interpolis.webp"
+    },
+    {
+      "@type": "Event",
+      "name": "Salon du livre de Pusignan 2027",
+      "startDate": "2027-09-18T10:00:00+02:00",
+      "endDate": "2027-09-19T17:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "Centre culturel de l'Odyssée",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "3 allée de l'Odyssée",
+          "postalCode": "69330",
+          "addressLocality": "Pusignan",
+          "addressCountry": "FR"
+        }
       },
-      {
-        "@type": "PodcastSeries",
-        "name": "Dans l'Ombre des Livres",
-        "url": "https://arthurnicolas.fr/#podcast",
-        "sameAs": [
-          "https://open.spotify.com/show/033r9RLPAxfJIBCkVPx3eZ",
-          "https://podcasts.apple.com/fr/podcast/dans-lombre-des-livres/id6813591154"
-        ],
-        "author": {"@id": "https://arthurnicolas.fr/#arthur-nicolas"}
+      "performer": {
+        "@id": "https://arthurnicolas.fr/#arthur-nicolas"
+      },
+      "url": "https://salon-livre-pusignan.com/edition-2027/"
+    },
+    {
+      "@type": "PodcastSeries",
+      "name": "Dans l'Ombre des Livres",
+      "url": "https://arthurnicolas.fr/#podcast",
+      "sameAs": [
+        "https://open.spotify.com/show/033r9RLPAxfJIBCkVPx3eZ",
+        "https://podcasts.apple.com/fr/podcast/dans-lombre-des-livres/id6813591154"
+      ],
+      "author": {
+        "@id": "https://arthurnicolas.fr/#arthur-nicolas"
       }
-    ]
-  }
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -272,7 +300,7 @@
             <h3><a class="store-title-link" href="livres/requiem.html">Requiem</a></h3>
             <p>Dark fantasy urbaine gothique · édition révisée 2026 · 374 pages.</p>
             <a class="store-detail-link" href="livres/requiem.html">Découvrir la fiche complète ↗</a>
-            <a class="button button-light" href="https://www.amazon.fr/s?k=Requiem+Arthur+Nicolas+B0H8Q5SGQV" target="_blank" rel="noreferrer sponsored">Rechercher sur Amazon ↗</a>
+            <a class="button button-light" href="https://www.amazon.fr/s?k=Requiem+Arthur+Nicolas+B0H8Q5SGQV" target="_blank" rel="noopener noreferrer">Rechercher sur Amazon ↗</a>
           </div>
         </article>
         <article class="store-card store-card-interpolis">
@@ -284,7 +312,7 @@
             <h3><a class="store-title-link" href="livres/interpolis.html">Interpolis</a></h3>
             <p>Premier roman · Les Éditions du Net · 355 pages.</p>
             <a class="store-detail-link" href="livres/interpolis.html">Découvrir la fiche complète ↗</a>
-            <a class="button button-line" href="https://www.amazon.fr/s?k=Interpolis+Arthur+Nicolas+9782312152530" target="_blank" rel="noreferrer sponsored">Rechercher sur Amazon ↗</a>
+            <a class="button button-line" href="https://www.amazon.fr/s?k=Interpolis+Arthur+Nicolas+9782312152530" target="_blank" rel="noopener noreferrer">Rechercher sur Amazon ↗</a>
           </div>
         </article>
       </div>
