@@ -471,3 +471,21 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #e6
  .author-journey-links a,.book-body .book-character,.book-body .book-motif,.book-body .book-spoiler summary{transition:none}
  .book-body .book-character:hover,.book-body .book-motif:hover{transform:none}
 }
+
+/* Accueil recentré sur les affiches : aucun espace réservé à une section doublon. */
+.cinema-gallery{padding-bottom:clamp(36px,5vw,65px)}
+.cinema-posters{margin-bottom:0}
+.cinema-gallery-note{display:none}
+.poster-podcast .poster-content{
+  inset:auto 13px 12px;
+  padding:35px 8px 5px;
+  background:linear-gradient(0deg,rgba(8,7,12,.82),rgba(8,7,12,.42) 57%,transparent);
+}
+.poster-podcast .poster-cta{
+  color:#fff;font-weight:700;font-size:clamp(.62rem,.9vw,.78rem);
+}
+@media(max-width:640px){
+  .cinema-gallery{padding-bottom:32px}
+  .poster-podcast .poster-content{inset:auto 6px 6px;padding:23px 6px 4px}
+  .poster-podcast .poster-cta{font-size:.54rem}
+}
