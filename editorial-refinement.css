@@ -612,3 +612,32 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #e6
 @media(prefers-reduced-motion:reduce){
  .cinema-poster.poster-enquete img{transition:none!important}
 }
+
+/* Affiche enquête : texte distinct du titre déjà imprimé dans le carnet. */
+.cinema-poster.poster-enquete{color:#fff}
+.cinema-poster.poster-enquete img{position:absolute;inset:0;z-index:0}
+.cinema-poster.poster-enquete::after{
+  background:linear-gradient(180deg,rgba(8,5,9,.18) 0%,transparent 25%,transparent 43%,rgba(8,5,9,.76) 70%,#080509 100%);
+}
+.poster-enquete .poster-number{
+  color:#fff;-webkit-text-fill-color:currentColor;
+  background:rgba(8,5,9,.75);padding:4px 7px;border-radius:2px;
+}
+.poster-enquete .poster-number span{color:#e7dce3}
+.poster-enquete .poster-content{
+  color:#fff;inset:auto 13px 12px;padding:30px 8px 5px;
+  background:linear-gradient(0deg,rgba(8,5,9,.88),rgba(8,5,9,.65) 65%,transparent);
+}
+.poster-enquete .poster-content .poster-category,
+.poster-enquete .poster-content .poster-detail,
+.poster-enquete .poster-content .poster-cta{
+  color:#fff;-webkit-text-fill-color:currentColor;text-shadow:0 1px 5px #000;
+}
+.poster-enquete .poster-content .poster-detail{margin:4px 0 14px}
+.poster-enquete .poster-cta{font-weight:700;font-size:clamp(.62rem,.9vw,.78rem)}
+@media(max-width:640px){
+  .poster-enquete .poster-content{inset:auto 6px 6px;padding:23px 6px 4px}
+  .poster-enquete .poster-content .poster-detail{font-size:.62rem;margin:3px 0 8px}
+  .poster-enquete .poster-cta{font-size:.54rem}
+  .poster-enquete .poster-number{padding:2px 4px}
+}
