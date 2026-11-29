@@ -139,3 +139,27 @@
  .js-book-motion .book-world-strap,.js-book-motion .book-cover-display{opacity:1;transform:none;transition:none!important}
 }
 @media(prefers-reduced-data:reduce){.book-body,.book-body .book-ambient span{animation:none!important}}
+
+/* Requiem : couverture réellement plein cadre, sans passe-partout autour de l'image. */
+.book-body.theme-requiem .book-cover-halo{
+ padding:0;
+ border:0;
+ background:transparent;
+ overflow:hidden;
+}
+.book-body.theme-requiem .book-cover-halo::before,
+.book-body.theme-requiem .book-cover-halo::after{
+ content:none;
+ display:none;
+}
+.book-body.theme-requiem .book-cover-halo img{
+ display:block;
+ width:100%;
+ height:auto;
+ object-fit:contain;
+ border:0;
+ background:#090c0e;
+}
+@media(max-width:760px){
+ .book-body.theme-requiem .book-cover-halo{padding:0}
+}
