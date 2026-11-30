@@ -613,31 +613,50 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #e6
  .cinema-poster.poster-enquete img{transition:none!important}
 }
 
-/* Affiche enquête : texte distinct du titre déjà imprimé dans le carnet. */
-.cinema-poster.poster-enquete{color:#fff}
-.cinema-poster.poster-enquete img{position:absolute;inset:0;z-index:0}
-.cinema-poster.poster-enquete::after{
-  background:linear-gradient(180deg,rgba(8,5,9,.18) 0%,transparent 25%,transparent 43%,rgba(8,5,9,.76) 70%,#080509 100%);
+
+/* Les six affiches partagent exactement la même grille typographique. */
+.cinema-posters .cinema-poster{container-type:inline-size;color:#f7f0f2}
+.cinema-posters .cinema-poster img{position:absolute;inset:0;z-index:0}
+.cinema-posters .cinema-poster::after{
+ background:linear-gradient(180deg,rgba(8,5,9,.42) 0%,transparent 24%,rgba(8,5,9,.10) 34%,rgba(8,5,9,.82) 65%,#080509 100%);
 }
-.poster-enquete .poster-number{
-  color:#fff;-webkit-text-fill-color:currentColor;
-  background:rgba(8,5,9,.75);padding:4px 7px;border-radius:2px;
+.cinema-posters .poster-number{
+ color:#fff;background:rgba(8,5,9,.55);padding:3px 6px;border-radius:2px;
 }
-.poster-enquete .poster-number span{color:#e7dce3}
-.poster-enquete .poster-content{
-  color:#fff;inset:auto 13px 12px;padding:30px 8px 5px;
-  background:linear-gradient(0deg,rgba(8,5,9,.88),rgba(8,5,9,.65) 65%,transparent);
+.cinema-posters .poster-content{
+ inset:auto 24px 24px;padding:0;background:none;
+ display:grid;grid-template-columns:minmax(0,1fr);width:auto;
+ align-items:start;color:#fff;text-shadow:0 2px 9px #080509;
 }
-.poster-enquete .poster-content .poster-category,
-.poster-enquete .poster-content .poster-detail,
-.poster-enquete .poster-content .poster-cta{
-  color:#fff;-webkit-text-fill-color:currentColor;text-shadow:0 1px 5px #000;
+.cinema-posters .poster-category{
+ color:#e9d6df;margin:0 0 8px;min-height:3em;
+ line-height:1.5;align-self:end;
 }
-.poster-enquete .poster-content .poster-detail{margin:4px 0 14px}
-.poster-enquete .poster-cta{font-weight:700;font-size:clamp(.62rem,.9vw,.78rem)}
+.cinema-posters .poster-title{
+ color:#fff;-webkit-text-fill-color:currentColor;
+ font-family:var(--serif);font-weight:600;letter-spacing:-.035em;
+ font-size:clamp(1rem,3vw,3.4rem);font-size:clamp(1rem,11.3cqi,3.4rem);
+ line-height:1;min-height:2em;margin:0;
+ overflow-wrap:normal;word-break:normal;
+}
+.cinema-posters .poster-detail{
+ color:#f2e9ee;margin:10px 0 13px;line-height:1.4;min-height:2.8em;
+}
+.cinema-posters .poster-cta{
+ color:#fff;font-size:.66rem;font-weight:600;
+ letter-spacing:.11em;gap:8px;padding-top:12px;
+}
+.cinema-posters .poster-podcast img{object-position:center 20%}
 @media(max-width:640px){
-  .poster-enquete .poster-content{inset:auto 6px 6px;padding:23px 6px 4px}
-  .poster-enquete .poster-content .poster-detail{font-size:.62rem;margin:3px 0 8px}
-  .poster-enquete .poster-cta{font-size:.54rem}
-  .poster-enquete .poster-number{padding:2px 4px}
+ .cinema-posters .poster-content{inset:auto 12px 12px}
+ .cinema-posters .poster-category{font-size:.48rem;margin:0 0 5px;letter-spacing:.075em}
+ .cinema-posters .poster-title{font-size:clamp(.96rem,4.5vw,1.75rem);font-size:clamp(.96rem,11.3cqi,1.85rem)}
+ .cinema-posters .poster-detail{font-size:.62rem;margin:7px 0 9px;min-height:2.8em}
+ .cinema-posters .poster-cta{font-size:.51rem;letter-spacing:.055em;padding-top:8px;gap:5px}
+ .cinema-posters .poster-number{padding:2px 4px}
+}
+@media(max-width:375px){
+ .cinema-posters .poster-content{inset:auto 10px 10px}
+ .cinema-posters .poster-detail{font-size:.55rem}
+ .cinema-posters .poster-cta{font-size:.47rem}
 }

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" role="img" aria-labelledby="title desc">
+<title id="title">Le bureau de l’enquête littéraire</title>
+<desc id="desc">Illustration originale d’un bureau en bois sombre, carnet de notes, ordinateur, tasse de café et lampe chaleureuse.</desc>
+<defs>
+ <linearGradient id="desk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4f322e"/><stop offset=".43" stop-color="#291e24"/><stop offset="1" stop-color="#120f18"/></linearGradient>
+ <radialGradient id="lamp" cx=".15" cy=".1" r=".85"><stop stop-color="#d8a16c" stop-opacity=".65"/><stop offset=".35" stop-color="#ab6858" stop-opacity=".25"/><stop offset="1" stop-color="#a55c51" stop-opacity="0"/></radialGradient>
+ <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#eee2cf"/><stop offset="1" stop-color="#b8a38e"/></linearGradient>
+ <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#252936"/><stop offset="1" stop-color="#090f1a"/></linearGradient>
+ <linearGradient id="cup" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8e6ca"/><stop offset="1" stop-color="#c6a589"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="22"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="48"/></filter>
+ <pattern id="grain" width="70" height="70" patternUnits="userSpaceOnUse"><path d="M0 32H70M0 68H70" stroke="#fff" stroke-opacity=".027"/><path d="M22 0v70M62 0v70" stroke="#000" stroke-opacity=".025"/></pattern>
+</defs>
+<rect width="1200" height="880" fill="url(#desk)"/>
+<rect width="1200" height="880" fill="url(#grain)"/>
+<rect width="1200" height="880" fill="url(#lamp)"/>
+<path d="M0 268c284 28 526 38 1200 19M0 618c440-34 882-26 1200-9" fill="none" stroke="#c9a28d" stroke-opacity=".055" stroke-width="9"/>
+<!-- lampe, halo et reflets -->
+<circle cx="170" cy="130" r="224" fill="#f5c48e" opacity=".25" filter="url(#soft)"/>
+<path d="M72 0h214l-44 123H116Z" fill="#19151a" stroke="#7f5751" stroke-width="7"/>
+<path d="M108 104h142l-24 27H128Z" fill="#ffce91" opacity=".65" filter="url(#shadow)"/>
+<!-- ordinateur portable, fermé à gauche -->
+<g transform="translate(37 395) rotate(-7 275 180)">
+ <rect x="2" y="27" width="518" height="339" rx="19" fill="#05070d" opacity=".65" filter="url(#shadow)"/>
+ <rect x="0" y="0" width="516" height="341" rx="17" fill="#34333a" stroke="#7d7776" stroke-width="6"/>
+ <rect x="17" y="17" width="482" height="292" rx="7" fill="url(#screen)"/>
+ <path d="M42 74H350M42 102H310M42 130H405M42 158H337M42 185H380M42 213H295" stroke="#9c858d" stroke-width="7" opacity=".25" stroke-linecap="round"/>
+ <rect x="42" y="39" width="139" height="10" rx="5" fill="#a7747a" opacity=".6"/>
+ <path d="M0 341h516l44 33H-44Z" fill="#888082" stroke="#4a454b" stroke-width="4"/>
+ <path d="M121 341h265l24 15H102Z" fill="#47434b"/>
+</g>
+<!-- papiers sur le bureau -->
+<g transform="translate(530 56) rotate(8 285 316)">
+ <rect x="9" y="16" width="535" height="627" rx="9" fill="#07070a" opacity=".5" filter="url(#shadow)"/>
+ <rect width="540" height="630" rx="8" fill="#b4a591"/>
+ <rect x="16" y="18" width="510" height="595" rx="5" fill="url(#paper)"/>
+ <path d="M55 65H486M55 79H486" stroke="#88786c" stroke-width="2" opacity=".5"/>
+
+
+ <path d="M56 123H322M56 155H410M56 187H356M56 219H270M56 251H398" stroke="#8d7466" stroke-width="3" opacity=".55"/>
+
+ <g stroke="#7d7268" stroke-width="3" opacity=".43">
+  <path d="M57 291H462M57 327H478M57 363H436M57 399H475M57 435H464M57 471H410M57 507H477M57 543H446"/>
+ </g>
+ <circle cx="432" cy="168" r="43" fill="none" stroke="#8d3c49" stroke-opacity=".66" stroke-width="4"/>
+ <path d="M404 167l18 17 31-41" fill="none" stroke="#8d3c49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<!-- sous-verre / tasse de café -->
+<ellipse cx="976" cy="745" rx="136" ry="57" fill="#07070a" opacity=".55" filter="url(#shadow)"/>
+<ellipse cx="983" cy="721" rx="114" ry="114" fill="#48323a" stroke="#aa8069" stroke-width="7"/>
+<ellipse cx="983" cy="721" rx="89" ry="89" fill="url(#cup)"/>
+<ellipse cx="983" cy="721" rx="70" ry="70" fill="#483028"/>
+<ellipse cx="978" cy="712" rx="52" ry="48" fill="#6b4433"/>
+<path d="M923 720c22 22 80 26 112 4" fill="none" stroke="#e9b784" opacity=".45" stroke-width="10"/>
+<path d="M1072 684c86-24 88 90 4 80" fill="none" stroke="#e6d3b8" stroke-width="20"/>
+<!-- stylo -->
+<g transform="translate(814 441) rotate(31)">
+ <rect x="0" y="0" width="15" height="277" rx="7" fill="#b78c7c" stroke="#4a3135" stroke-width="3"/>
+ <path d="M1 267h13l-7 30Z" fill="#d9c3ad"/>
+ <rect x="0" y="0" width="15" height="45" rx="5" fill="#47313a"/>
+</g>
+<!-- signature graphique -->
+<path d="M51 838h1098" stroke="#e8b99a" stroke-opacity=".25"/>
+
+
+</svg>
