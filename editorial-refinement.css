@@ -668,3 +668,24 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #e6
 @media(hover:none){
   #affiche .cinema-poster:hover,#affiche .cinema-poster:hover img{transform:none}
 }
+
+/* Reel vertical : cadre presse et chargement volontaire du contenu externe. */
+.press-page .press-reel-stage{
+ display:grid;place-items:center;padding:clamp(12px,3vw,28px);
+ background:radial-gradient(ellipse at center,#261824,#09090d 75%);
+}
+.press-page .press-reel-placeholder{
+ width:min(100%,360px);aspect-ratio:9/16;max-height:500px;
+ min-height:260px;display:flex;flex-direction:column;justify-content:center;
+ align-items:center;text-align:center;gap:18px;padding:18px;
+ border:1px solid rgba(213,186,199,.22);background:#100b13;color:#f2e8ed;
+}
+.press-page .press-reel-placeholder p{margin:0;color:#f2e8ed}
+.press-page .press-reel-placeholder small{font-size:.72rem;line-height:1.5;color:#c8b7c2}
+.press-page .press-reel-placeholder button{cursor:pointer;font-family:inherit}
+.press-page .press-reel-player{width:min(100%,430px);min-width:0}
+.press-page .press-reel-player iframe{
+ display:block;width:100%;height:auto;aspect-ratio:9/19;
+ min-height:420px;border:0;background:#fff;
+}
+.press-page .press-reel-stage [hidden]{display:none!important}
